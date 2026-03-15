@@ -1,0 +1,27 @@
+# Smart Resume Screening System Using Machine Learning
+
+This project uses Machine Learning and Natural Language Processing to classify resumes into job categories such as Data Science, AI/ML, and Web Development.
+
+## Technologies Used
+- Python
+- Flask
+- Pandas
+- Scikit-learn
+- HTML
+- CSS
+
+## Features
+- Resume text classification using machine learning
+- NLP-based text processing
+- Real-time prediction using Flask web interface
+
+## How to Run
+
+1. Install dependencies
+pip install -r requirements.txt
+
+2. Train the model
+python model.py
+
+3. Run the application
+python app.py
